@@ -10,6 +10,16 @@ I used Bicep to rebuild the network and Ubuntu VM, then restored Frappe Helpdesk
 
 [Recovery test · 30 Nov 2026](https://github.com/PodzoXD/azure-support-ticketing#recovery-test) · [Review the Bicep template](https://github.com/PodzoXD/azure-support-ticketing/blob/main/infra/main.bicep)
 
+## [ESCO VolleyManager](https://esco-volleymanager.vercel.app/o-aplikacji) · CodeNest Group
+
+As part of my job, I was asked to shape the web experience for ESCO VolleyManager, an app that helps volleyball teams manage sign-ups, waiting lists and team dues.
+
+My teammate and I agreed on the visual direction. He developed the Android app. I defined the features and designed most of the interface for the **installable web app (PWA) and public website**.
+
+I translated those requirements into instructions for **Claude and Codex**, which generated the web code. I reviewed the results from a player’s or admin’s perspective and requested specific changes to the layout, wording and behaviour.
+
+[Explore the website](https://esco-volleymanager.vercel.app/o-aplikacji) · [Browse the project on GitHub](https://github.com/CodeNestGroup/Siatk-wka)
+
 ## Background
 
 - **Azure** — Passed AZ-900 and currently preparing for AZ-104.
