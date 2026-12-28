@@ -1,6 +1,6 @@
 # Technology icons
 
-Azure, Linux, Bash, Docker, Git and GitHub icons from [Devicon](https://github.com/devicons/devicon). Bicep icon from [Azure/Bicep](https://github.com/Azure/bicep/blob/main/src/icons/bicep-logo-256.png). Trademarks belong to their respective owners.
+Azure, Linux, Bash, Docker, Git and GitHub icons from [Devicon](https://github.com/devicons/devicon). Bicep icon from [Azure/Bicep](https://github.com/Azure/bicep/blob/main/docs/images/BicepLogoImage.svg). Trademarks belong to their respective owners.
 
 ~~~
 The MIT License (MIT)

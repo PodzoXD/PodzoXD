@@ -3,9 +3,9 @@
 I work in IT support in Poland and I’m looking for a **junior cloud or infrastructure engineering role focused on Azure**. My background is in networking and fiber optics.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/tools.png">
-  <img src="assets/tools.png" alt="Azure, Bicep, Linux, Bash, Docker, Git and GitHub" width="770">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/tools.svg">
+  <img src="assets/tools.svg" alt="Azure, Bicep, Linux, Bash, Docker, Git and GitHub" width="770">
 </picture>
 
 ## [Azure Support Ticketing](https://github.com/PodzoXD/azure-support-ticketing)
