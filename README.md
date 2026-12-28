@@ -1,16 +1,17 @@
-## Hey there 👋
+# Mateusz Podżorski
 
-I'm Mateusz, a Computer Science student (Cloud Developer track) at WSB in Cieszyn, Poland.
+I work in IT support in Poland and I’m looking for a **junior cloud or infrastructure engineering role focused on Azure**. My background is in networking and fiber optics.
 
-I come from the hardware and network side of IT: IT technician school, fiber-optic and networking internships, and now hands-on IT support work. I'd rather build and run infrastructure than write apps, so I'm heading for a Cloud / Infrastructure Engineer role.
+## [Azure Support Ticketing](https://github.com/PodzoXD/azure-support-ticketing)
 
-Passed AZ-900, now studying for **AZ-104 (Azure Administrator)**, and I turn every topic into a real project I can deploy, break and fix.
+**I recovered a test ticket after deleting the entire Azure resource group that hosted the helpdesk.**
 
-**What I work with:** Azure, Bicep, Azure CLI, Linux (Ubuntu), Bash, Docker, networking (VNets, subnets, NSGs, TCP/IP)
+I used Bicep to rebuild the network and Ubuntu VM, then restored Frappe Helpdesk from a backup in Azure Blob Storage. Keeping backups in a separate resource group meant they survived the deletion.
 
-**Featured project:** [azure-support-ticketing](https://github.com/PodzoXD/azure-support-ticketing): a helpdesk for a 6-person IT company deployed on Azure as code: VNet + NSG, Ubuntu VM set up by cloud-init, budget and CPU alerts, backups to Blob Storage with a write-only SAS token.
+[Recovery test · 30 Nov 2026](https://github.com/PodzoXD/azure-support-ticketing#recovery-test) · [Review the Bicep template](https://github.com/PodzoXD/azure-support-ticketing/blob/main/infra/main.bicep)
 
-**Fun facts:**
-- 92% on my IT technician vocational exams
-- English: C1 (EF SET)
-- Hobbies: gym, cars, building things
+## Background
+
+- **Azure** — Passed AZ-900 and currently preparing for AZ-104.
+- **Education** — Computer Science student, Cloud Developer track at WSB in Cieszyn.
+- **English** — C1 (EF SET).
